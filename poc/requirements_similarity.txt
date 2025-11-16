@@ -1,0 +1,7 @@
+openai
+chromadb
+sentence-transformers
+pandas
+numpy
+torch
+transformers 

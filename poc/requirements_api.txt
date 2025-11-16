@@ -1,0 +1,5 @@
+flask==2.3.3
+flask-cors==4.0.0
+cos-python-sdk-v5==1.9.30
+configparser==6.0.0
+urllib3==1.26.16 
